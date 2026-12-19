@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-mint-maintenance
-description: Maintain SigmaOS-kernel-mint (sigmaos): Linux Mint kernel meta-component for SigmaOS fallback compatibility.
+description: "Maintain SigmaOS-kernel-mint (sigmaos): Linux Mint kernel meta-component for SigmaOS fallback compatibility."
 ---
 
 # SigmaOS-kernel-mint Maintenance & Parity Skill
