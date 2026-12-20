@@ -60,3 +60,11 @@ Architectural and reliability patterns inspired by mature open-source components
 1. Harden atomic boot-slot/state persistence with fsync barriers, checksummed headers, and deterministic rollback counters (RAUC/systemd-boot pattern).
 2. Add QEMU/OVMF hardware-in-the-loop and fault-injection tests covering corrupted metadata and partial-write recovery.
 3. Integrate cleanly with `SigmaOS-system` and `SigmaOS-ISO` boot profiles for end-to-end verified boot.
+
+## Debian-Edition Readiness
+
+- [ ] The Debian edition already installs Debian kernels via d-i/live-build;
+      this fallback path must not shadow `linux-image-*` packages or break
+      `kernel-install`/sd-boot entry generation.
+- [ ] Verified-boot metadata must stay consistent across the Debian
+      shim/GRUB path and the Arch UKI path.
