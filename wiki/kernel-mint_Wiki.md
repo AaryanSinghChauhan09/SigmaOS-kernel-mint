@@ -1,6 +1,6 @@
 # SigmaOS-kernel-mint Component Wiki
 
-Linux Mint kernel meta-component for SigmaOS fallback compatibility.
+Linux Mint kernel meta-component for SigmaOS fallback compatibility
 
 ## Overview
 
