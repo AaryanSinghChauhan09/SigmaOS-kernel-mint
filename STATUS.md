@@ -68,3 +68,16 @@ Architectural and reliability patterns inspired by mature open-source components
       `kernel-install`/sd-boot entry generation.
 - [ ] Verified-boot metadata must stay consistent across the Debian
       shim/GRUB path and the Arch UKI path.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Stable`
+- **Next milestone:** Integration with system profile
+- **Test evidence:** Component builds and functions correctly
+- Declared next milestone: Integration with system profile
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
