@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-kernel-mint
 - **Description:** Linux Mint kernel meta-component for SigmaOS fallback compatibility.
-- **Implementation:** Rust — 2 source file(s), ~74 LOC + 1 shell script(s), ~78 LOC
-- **Language:** rust · **Maturity:** Stable
+- **Implementation:** 1 source file(s), ~18 LOC + 1 shell script(s), ~78 LOC
+- **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: add Build & Test section to AGENTS.md (2026-12-23)
+- **Last commit:** chore(manifest): backfill language field (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
