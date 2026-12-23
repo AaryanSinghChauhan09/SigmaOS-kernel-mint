@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-kernel-mint"
+name = "SigmaOS-kernel-mint"
 kind = "kernel"
 version = "6.5.0"
 format = "deb-pkg"
