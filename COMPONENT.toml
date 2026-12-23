@@ -8,6 +8,7 @@ kind = "kernel"
 version = "6.5.0"
 format = "deb-pkg"
 id = "sigmaos-kernel-mint"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "Linux Mint kernel meta-component for SigmaOS fallback compatibility."
 
