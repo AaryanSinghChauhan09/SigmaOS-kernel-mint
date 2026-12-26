@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-kernel-mint
 - **Description:** Linux Mint kernel meta-component for SigmaOS fallback compatibility.
-- **Implementation:** 1 source file(s), ~18 LOC + 1 shell script(s), ~78 LOC
-- **Language:** shell · **Maturity:** Stable
+- **Implementation:** Rust — 4 source file(s), ~464 LOC + 1 shell script(s), ~78 LOC
+- **Language:** rust · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
+- **Last commit:** feat: implement kernel profile crate + CLI (was scaffold placeholder) (2026-12-26)
 - **Working tree:** clean
 
 ## Connection status
