@@ -16,3 +16,37 @@ fn cli_exits_zero_and_prints_sigmaos_identity() {
     let stdout = String::from_utf8_lossy(&out.stdout);
     assert!(stdout.contains("SigmaOS"), "stdout={stdout}");
 }
+
+#[test]
+fn cli_meta_params_plan_and_rejects_unknown() {
+    // Arrange
+    let bin = env!("CARGO_BIN_EXE_sigmaos-kernel-mint");
+
+    // Act
+    let meta = Command::new(bin).arg("meta").output().expect("meta");
+    let params = Command::new(bin)
+        .args(["params", "UUID=demo-1", "--extra", "quiet"])
+        .output()
+        .expect("params");
+    let plan = Command::new(bin)
+        .args(["plan", "UUID=demo-1"])
+        .output()
+        .expect("plan");
+    let bad = Command::new(bin).arg("bogus").output().expect("bad");
+
+    // Assert
+    let meta_out = String::from_utf8_lossy(&meta.stdout);
+    assert!(meta.status.success());
+    assert!(meta_out.contains("suite=mint"));
+    assert!(meta_out.contains("kernel-release=6.5.0"));
+    assert!(params.status.success());
+    assert_eq!(
+        String::from_utf8_lossy(&params.stdout).trim(),
+        "root=UUID=demo-1 ro quiet"
+    );
+    assert!(plan.status.success());
+    let plan_out = String::from_utf8_lossy(&plan.stdout);
+    assert!(plan_out.contains("apt-get install -y linux-image-generic"));
+    assert!(plan_out.contains("update-initramfs -u -k all"));
+    assert!(!bad.status.success());
+}

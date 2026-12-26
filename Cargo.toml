@@ -1,0 +1,36 @@
+[package]
+name = "sigmaos-kernel-mint"
+version = "6.5.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "Linux Mint kernel meta-component: apt package plan, initramfs-tools modules, kernel cmdline"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-mint"
+license = "GPL-3.0-or-later"
+keywords = ["sigmaos", "os", "systems", "mint", "kernel"]
+categories = ["os"]
+publish = false
+
+[lib]
+name = "sigmaos_kernel_mint_lib"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "sigmaos-kernel-mint"
+path = "src/main.rs"
+
+[dependencies]
+thiserror = "1.0"
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+pretty_assertions = "1.4"
+
+[features]
+default = []
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
