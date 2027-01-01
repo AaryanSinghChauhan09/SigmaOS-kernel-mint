@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Linux Mint kernel meta-component: apt package plan, initramfs-tools modules, kernel cmdline
- Linux Mint kernel meta-component: apt package plan, initramfs-tools modules, kernel cmdline
+ SigmaOS component: Linux Mint kernel meta-component: apt package plan, initramfs-tools modules, kernel cmdline
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
