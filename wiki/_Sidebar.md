@@ -1,6 +1,7 @@
 ## SigmaOS-kernel-mint
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kernel-mint — Development Plan
 - [kernel-mint_Wiki](kernel-mint_Wiki.md) — SigmaOS-kernel-mint Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-kernel-mint — Regression Matrix
 - [SIGMAOS-KERNEL-MINT_Wiki](SIGMAOS-KERNEL-MINT_Wiki.md) — SigmaOS-SigmaOS-kernel-mint Component Wiki
