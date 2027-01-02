@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-kernel-mint — Linux Mint kernel profile CLI.
 //!
 //! Commands:
